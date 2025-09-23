@@ -14,3 +14,4 @@ deleteTask(newTask)
         newTask.remove()
     }
  }
+ 
